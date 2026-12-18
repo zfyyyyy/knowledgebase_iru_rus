@@ -1,1 +1,30 @@
-# knowledgebase_iru_rus
+# 机器人知识库 · IRU RUS
+
+记录机器人项目怎样跑起来、实验结果怎样复现，以及调试时遇到的问题怎样解决。
+
+[写作与上传规范](AGENTS.md) · [项目模板](templates/project.md) · [笔记模板](templates/note.md) · [笔记示例](examples/nav2-map.md)
+
+## 项目与笔记
+
+| 类型 | 适合记录什么 | 从哪里开始 |
+| --- | --- | --- |
+| 项目 | 一套可以运行的系统，如从仿真建图到自主导航 | 复制[项目模板](templates/project.md)到 `projects/<项目名>/README.md` |
+| 知识笔记 | 一个可以单独回答的问题，如怎样确认导航加载了哪张图 | 复制[笔记模板](templates/note.md)到 `notes/<主题名>/README.md` |
+
+### 项目索引
+
+首个项目收录后，这里会列出项目入口、运行环境和已验证的功能。
+<!-- 首次收录时替换上一段。每条写成 - [项目名](projects/目录名/README.md) · 环境 · 已验证的功能或待验证项 -->
+
+### 笔记索引
+
+写法示例 · [为什么刚保存了地图，Nav2 还在用原来的那张？](examples/nav2-map.md)
+<!-- 正式笔记每条写成 - [问题](notes/目录名/README.md) · 一句话结论。保留上面的写法示例。 -->
+
+## 交给 AI 整理
+
+把下面这段话和源码、实验记录或截图一起交给 AI，替换书名号里的主题即可。
+
+> 请把《本次主题》整理并上传到 GitHub 仓库 [zfyyyyy/knowledgebase_iru_rus](https://github.com/zfyyyyy/knowledgebase_iru_rus)。先读仓库根目录的 [AGENTS.md](AGENTS.md)，查找已有条目，再按项目或笔记模板整理。把实际验证过的结果和待验证项分开写，更新首页索引，检查命令和链接，上传后给我条目链接和提交记录。
+
+项目的章节和演示排版参考 [Robot Programming 中文 README](https://github.com/p20030920p/Robot-Programming/blob/main/README.zh-CN.md)。
