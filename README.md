@@ -8,8 +8,10 @@
 
 | 类型 | 适合记录什么 | 从哪里开始 |
 | --- | --- | --- |
-| 项目 | 一套可以运行的系统，如从仿真建图到自主导航 | 复制[项目模板](templates/project.md)到 `projects/<项目名>/README.md` |
+| 项目 | 可复现的实验或系统，如 PID 调参、视觉识别或自主导航 | 复制[项目模板](templates/project.md)到 `projects/<项目名>/README.md` |
 | 知识笔记 | 一个可以单独回答的问题，如怎样确认导航加载了哪张图 | 复制[笔记模板](templates/note.md)到 `notes/<主题名>/README.md` |
+
+项目通常从“背景”和“快速开始”写起，后续标题按实际功能安排。控制项目可以接着写“参考轨迹、控制器、误差分析”。涉及 SLAM 或 Nav2 时，可选用[建图与导航章节](templates/navigation.md)。
 
 ### 项目索引
 
