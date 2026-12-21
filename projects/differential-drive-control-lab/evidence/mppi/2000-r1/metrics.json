@@ -1,0 +1,16 @@
+{
+  "status": "succeeded",
+  "controller": "mppi",
+  "path": "sine",
+  "pose_source": "Gazebo simulator ground truth (also used as ideal feedback)",
+  "controller_velocity_feedback": "/wheel_odom (Gazebo DiffDrive wheel odometry)",
+  "samples": 405,
+  "error_code": 0,
+  "error_msg": "",
+  "duration_sim_s": 19.66,
+  "cross_track_rmse_m": 0.020789764971488243,
+  "cross_track_max_m": 0.054498216760663014,
+  "heading_rmse_rad": 0.2698632218847129,
+  "final_position_error_m": 0.10075457435740962,
+  "mean_actual_speed_m_s": 0.22328100418774613
+}

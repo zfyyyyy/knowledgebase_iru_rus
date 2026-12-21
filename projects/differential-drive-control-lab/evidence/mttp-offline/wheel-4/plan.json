@@ -1,0 +1,10 @@
+{
+  "path": "sine",
+  "speed": 0.3,
+  "accel": 0.6,
+  "wheel_limit": 4.0,
+  "headless": true,
+  "length_m": 4.665309409757212,
+  "planned_s": 20.238988189150913,
+  "uniform_cap_s": 22.43529357237657
+}

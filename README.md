@@ -15,8 +15,7 @@
 
 ### 项目索引
 
-首个项目收录后，这里会列出项目入口、运行环境和已验证的功能。
-<!-- 首次收录时替换上一段。每条写成 - [项目名](projects/目录名/README.md) · 环境 · 已验证的功能或待验证项 -->
+- [两轮差速车控制实验](projects/differential-drive-control-lab/README.md) · [English](projects/differential-drive-control-lab/README.en.md) · ROS 2 Jazzy / Gazebo Sim 8 · 轮速 PID、六种 Gazebo 跟踪入口与 MTTP 离线规划的参数对照。
 
 ### 笔记索引
 

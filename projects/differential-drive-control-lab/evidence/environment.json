@@ -1,0 +1,9 @@
+{
+  "os": "Ubuntu 24.04.4 LTS",
+  "ros": "Jazzy",
+  "gazebo_sim": "8.11.0",
+  "python": "3.12.3",
+  "scipy": "1.11.4",
+  "numpy": "1.26.4",
+  "matplotlib": "3.6.3"
+}

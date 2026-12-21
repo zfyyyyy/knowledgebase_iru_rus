@@ -1,0 +1,86 @@
+[
+  {
+    "value": 4,
+    "run": "20261222_024445_643504_mttp_sine",
+    "cmd": [
+      "./lab",
+      "mttp",
+      "--path",
+      "sine",
+      "--speed",
+      "0.30",
+      "--accel",
+      "0.60",
+      "--wheel-limit",
+      "4",
+      "--headless"
+    ],
+    "evidence": "evidence/mttp-offline/wheel-4",
+    "metrics": {
+      "path": "sine",
+      "speed": 0.3,
+      "accel": 0.6,
+      "wheel_limit": 4.0,
+      "headless": true,
+      "length_m": 4.665309409757212,
+      "planned_s": 20.238988189150913,
+      "uniform_cap_s": 22.43529357237657
+    }
+  },
+  {
+    "value": 5,
+    "run": "20261222_024446_802234_mttp_sine",
+    "cmd": [
+      "./lab",
+      "mttp",
+      "--path",
+      "sine",
+      "--speed",
+      "0.30",
+      "--accel",
+      "0.60",
+      "--wheel-limit",
+      "5",
+      "--headless"
+    ],
+    "evidence": "evidence/mttp-offline/wheel-5",
+    "metrics": {
+      "path": "sine",
+      "speed": 0.3,
+      "accel": 0.6,
+      "wheel_limit": 5.0,
+      "headless": true,
+      "length_m": 4.665309409757212,
+      "planned_s": 16.661157948980787,
+      "uniform_cap_s": 18.106660366569084
+    }
+  },
+  {
+    "value": 8,
+    "run": "20261222_024447_926590_mttp_sine",
+    "cmd": [
+      "./lab",
+      "mttp",
+      "--path",
+      "sine",
+      "--speed",
+      "0.30",
+      "--accel",
+      "0.60",
+      "--wheel-limit",
+      "8",
+      "--headless"
+    ],
+    "evidence": "evidence/mttp-offline/wheel-8",
+    "metrics": {
+      "path": "sine",
+      "speed": 0.3,
+      "accel": 0.6,
+      "wheel_limit": 8.0,
+      "headless": true,
+      "length_m": 4.665309409757212,
+      "planned_s": 16.05108150364311,
+      "uniform_cap_s": 16.05108150364311
+    }
+  }
+]
