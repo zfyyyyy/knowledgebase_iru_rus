@@ -19,7 +19,7 @@ J=\sum_{k=0}^{\infty}\left(e_k^{\mathsf T}Qe_k+\delta u_k^{\mathsf T}R\delta u_k
 $$
 
 $$
-Q=\operatorname{diag}(18,Q_y,10),\qquad R=\operatorname{diag}(0.9,0.55)
+Q=\mathrm{diag}(18,Q_y,10),\qquad R=\mathrm{diag}(0.9,0.55)
 $$
 
 Q penalizes state errors, R penalizes input corrections, and Qy is the lateral-error weight.

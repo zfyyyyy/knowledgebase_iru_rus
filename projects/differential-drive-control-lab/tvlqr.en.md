@@ -19,7 +19,7 @@ K_k=(R+B_k^{\mathsf T}P_{k+1}B_k)^{-1}B_k^{\mathsf T}P_{k+1}A_k
 $$
 
 $$
-R=c_R\operatorname{diag}(0.9,0.55)
+R=c_R\mathrm{diag}(0.9,0.55)
 $$
 
 Kk changes along the reference. Larger R multipliers put a higher cost on input corrections.

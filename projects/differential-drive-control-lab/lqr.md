@@ -19,7 +19,7 @@ J=\sum_{k=0}^{\infty}\left(e_k^{\mathsf T}Qe_k+\delta u_k^{\mathsf T}R\delta u_k
 $$
 
 $$
-Q=\operatorname{diag}(18,Q_y,10),\qquad R=\operatorname{diag}(0.9,0.55)
+Q=\mathrm{diag}(18,Q_y,10),\qquad R=\mathrm{diag}(0.9,0.55)
 $$
 
 Q 惩罚状态误差，R 惩罚输入修正量。Qy 是横向误差的权重，数值越大表示代价函数越重视横向偏差。

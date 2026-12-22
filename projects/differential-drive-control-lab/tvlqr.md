@@ -19,7 +19,7 @@ K_k=(R+B_k^{\mathsf T}P_{k+1}B_k)^{-1}B_k^{\mathsf T}P_{k+1}A_k
 $$
 
 $$
-R=c_R\operatorname{diag}(0.9,0.55)
+R=c_R\mathrm{diag}(0.9,0.55)
 $$
 
 Kk 随参考轨迹变化。R 的倍率越大，代价函数越重视限制对参考控制输入的修正。
