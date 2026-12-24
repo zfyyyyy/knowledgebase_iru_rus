@@ -1,6 +1,6 @@
 # 两轮差速车控制实验 · 调参与轨迹对照
 
-用同一条 S 弯比较 Pure Pursuit、LQR、TVLQR、MPC、MPPI 和 MTTP + TVLQR，保留 24 次 Gazebo 跟踪的实际轨迹，并附 7 组轮速 PID、3 组 MTTP 离线规划的波形与复现命令。
+用同一条 S 弯比较 Pure Pursuit、LQR、TVLQR、MPC、MPPI 和 MTTP + TVLQR，保留原始 24 次 Gazebo 跟踪记录及新增的 30 次 LQR / TVLQR 权重实验，并附 7 组轮速 PID、3 组 MTTP 离线规划的波形与复现命令。
 
 [English](README.en.md)
 
@@ -37,8 +37,8 @@ cd ~/桌面/project/tracking_control_lab
 | --- | --- | --- |
 | [轮速 PID](pid.md) | 纯 P、PI、PID、滑块上限；测速噪声 0 和 0.10 rad/s | 7 组数据、轮速/电压波形、双轮直行图、面板 |
 | [Pure Pursuit](rpp.md) | 前瞻 0.30、0.60、1.20 m | 3 次 Gazebo 跟踪、轨迹和角速度、[Gazebo 实录](demo/rpp-gazebo-live.mp4) · [RViz 实录](demo/rpp-rviz.mp4) |
-| [LQR](lqr.md) | 横向权重 Qy = 15、75、300 | 3 次 Gazebo 跟踪、几何与时间误差、[Gazebo 实录](demo/lqr-gazebo-live.mp4) · [轨迹回放](demo/lqr-gazebo-replay.mp4) |
-| [TVLQR](tvlqr.md) | R 倍率 0.25、1、4 | 3 次 Gazebo 跟踪、角速度指令、[Gazebo 实录](demo/tvlqr-gazebo-live.mp4) · [轨迹回放](demo/tvlqr-gazebo-replay.mp4) |
+| [LQR](lqr.md) | Qx、Qy、Qθ、Rv、Rω 与两种倍率 | [7 组对照，15 段实录](lqr.md#七组权重对照) · [CSV](evidence/lqr/weights/summary.csv) · [原轨迹回放](demo/lqr-gazebo-replay.mp4) |
+| [TVLQR](tvlqr.md) | Qx、Qy、Qθ、Rv、Rω 与两种倍率 | [7 组对照，15 段实录](tvlqr.md#七组权重对照) · [CSV](evidence/tvlqr/weights/summary.csv) · [原轨迹回放](demo/tvlqr-gazebo-replay.mp4) |
 | [MPC](mpc.md) | 预测 10、20、30 步 | 3 次 Gazebo 跟踪、误差与计算耗时、[Gazebo 实录](demo/mpc-gazebo-live.mp4) · [轨迹回放](demo/mpc-gazebo-replay.mp4) |
 | [MPPI](mppi.md) | 每轮 400、1000、2000 个样本 | 9 次 Gazebo 跟踪，重复数据和[Gazebo 实录](demo/mppi-gazebo-live.mp4) · [轨迹回放](demo/mppi-gazebo-replay.mp4) |
 | [MTTP](mttp.md) | 计划轮速上限 4、5、8 rad/s | 3 次离线规划、3 次 Gazebo 跟踪、[Gazebo 实录](demo/mttp-gazebo-live.mp4) · [轨迹回放](demo/mttp-gazebo-replay.mp4) |
@@ -47,6 +47,7 @@ cd ~/桌面/project/tracking_control_lab
 
 | 测试条件 | 成功判据 | 实际结果与证据 |
 | --- | --- | --- |
+| LQR / TVLQR | 每档完成跟踪，录屏可解码并与反馈日志对应 | 30/30 · [LQR](evidence/lqr/weights/summary.csv) · [TVLQR](evidence/tvlqr/weights/summary.csv) |
 | Gazebo 空场地 S 弯 | `status` 为 `succeeded`，并产出路线和时序数据 | 24/24 成功，每档见[总表 CSV](evidence/gazebo-summary.csv) |
 | MTTP 离线规划 | 有完整从起点到终点的参考速度和时间 | 3 组 [离线计划](evidence/mttp-offline/summary.json) |
 | PID 电机模型 | 记录起步、扰动及饱和，保留轮速、电压与直行数据 | 7 组 [PID 数据](evidence/pid/summary.csv) |

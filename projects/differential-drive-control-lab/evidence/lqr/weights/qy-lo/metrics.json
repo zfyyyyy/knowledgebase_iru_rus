@@ -1,0 +1,29 @@
+{
+  "status": "succeeded",
+  "controller": "lqr",
+  "path": "sine",
+  "pose_source": "Gazebo simulator ground truth (also used as ideal feedback)",
+  "controller_velocity_feedback": "/wheel_odom for initial heading alignment; pose feedback during tracking",
+  "samples": 351,
+  "error_code": null,
+  "error_msg": null,
+  "duration_sim_s": 19.0,
+  "cross_track_rmse_m": 0.002569565288952412,
+  "cross_track_max_m": 0.005747933449330389,
+  "heading_rmse_rad": 0.004987830632779898,
+  "final_position_error_m": 0.005747933449330388,
+  "mean_actual_speed_m_s": 0.2446488098453454,
+  "planned_time_s": 19.023930378356926,
+  "Q_diag": [
+    18.0,
+    15.0,
+    10.0
+  ],
+  "R_diag": [
+    0.9,
+    0.55
+  ],
+  "optimizer_failures": 0,
+  "scheduled_position_rmse_m": 0.005185708487653004,
+  "controller_p95_ms": 0.2240962000200852
+}

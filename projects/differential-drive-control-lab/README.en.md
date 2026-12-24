@@ -1,6 +1,6 @@
 # Differential-drive control experiments
 
-Compare Pure Pursuit, LQR, TVLQR, MPC, MPPI and MTTP with TVLQR on one S-shaped path. The project preserves 24 Gazebo tracking runs, seven wheel-speed PID cases and three offline MTTP schedules, together with plots, videos and commands.
+Compare Pure Pursuit, LQR, TVLQR, MPC, MPPI and MTTP with TVLQR on one S-shaped path. The project preserves the original 24 Gazebo runs and 30 additional LQR / TVLQR trials, seven wheel-speed PID cases and three offline MTTP schedules, together with plots, videos and commands.
 
 [简体中文](README.md) · [Run summary CSV](evidence/gazebo-summary.csv)
 
@@ -37,8 +37,8 @@ Each lesson includes standard LaTeX math blocks, exact color-to-parameter mappin
 | --- | --- | --- |
 | [Wheel-speed PID](pid.en.md) | P, PI, PID and maximum slider gains; noise SD of 0 or 0.10 rad/s | 7 cases, speed and voltage waveforms, integrated straight-line motion and panel |
 | [Pure Pursuit](rpp.en.md) | 0.30, 0.60 and 1.20 m lookahead | 3 runs, XY and turn-rate plots, [live Gazebo recording](demo/rpp-gazebo-live.mp4) · [live RViz recording](demo/rpp-rviz.mp4) |
-| [LQR](lqr.en.md) | Lateral weight Qy of 15, 75 and 300 | 3 runs, geometric and timed errors, [live Gazebo recording](demo/lqr-gazebo-live.mp4) · [trajectory replay](demo/lqr-gazebo-replay.mp4) |
-| [TVLQR](tvlqr.en.md) | R multipliers of 0.25, 1 and 4 | 3 runs, turn-rate commands, [live Gazebo recording](demo/tvlqr-gazebo-live.mp4) · [trajectory replay](demo/tvlqr-gazebo-replay.mp4) |
+| [LQR](lqr.en.md) | Qx, Qy, Qθ, Rv, Rω and two scales | [7 comparisons and 15 recordings](lqr.en.md#seven-weight-comparisons) · [CSV](evidence/lqr/weights/summary.csv) · [Original replay](demo/lqr-gazebo-replay.mp4) |
+| [TVLQR](tvlqr.en.md) | Qx, Qy, Qθ, Rv, Rω and two scales | [7 comparisons and 15 recordings](tvlqr.en.md#seven-weight-comparisons) · [CSV](evidence/tvlqr/weights/summary.csv) · [Original replay](demo/tvlqr-gazebo-replay.mp4) |
 | [MPC](mpc.en.md) | Prediction horizons of 10, 20 and 30 steps | 3 runs, tracking errors and computation time, [live Gazebo recording](demo/mpc-gazebo-live.mp4) · [trajectory replay](demo/mpc-gazebo-replay.mp4) |
 | [MPPI](mppi.en.md) | 400, 1000 and 2000 samples per iteration | 9 runs, repeated trial data and [live Gazebo recording](demo/mppi-gazebo-live.mp4) · [trajectory replay](demo/mppi-gazebo-replay.mp4) |
 | [MTTP](mttp.en.md) | Reference wheel-rate caps of 4, 5 and 8 rad/s | 3 offline schedules, 3 Gazebo runs and [live Gazebo recording](demo/mttp-gazebo-live.mp4) · [trajectory replay](demo/mttp-gazebo-replay.mp4) |
@@ -47,6 +47,7 @@ Each lesson includes standard LaTeX math blocks, exact color-to-parameter mappin
 
 | Test | Completion criterion | Evidence |
 | --- | --- | --- |
+| LQR / TVLQR | Tracking succeeded with matching screen capture and feedback log | 30/30 · [LQR](evidence/lqr/weights/summary.csv) · [TVLQR](evidence/tvlqr/weights/summary.csv) |
 | Gazebo S-shaped route | Each run reports `succeeded` and writes trajectory and time series | 24 of 24 runs completed. See [results CSV](evidence/gazebo-summary.csv). |
 | Offline MTTP | The speed and time references cover the full route | 3 [offline plans](evidence/mttp-offline/summary.json) |
 | Motor PID | The run records the reference step, load response and voltage limits | 7 [wheel-speed experiments](evidence/pid/summary.csv) |

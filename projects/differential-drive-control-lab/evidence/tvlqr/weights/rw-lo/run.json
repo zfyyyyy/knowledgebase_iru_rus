@@ -1,0 +1,20 @@
+{
+  "controller": "tvlqr",
+  "path": "sine",
+  "headless": false,
+  "watch": true,
+  "show_plot": false,
+  "speed": 0.3,
+  "lookahead": 0.6,
+  "lateral_weight": 75.0,
+  "effort_scale": 1.0,
+  "along_weight": 18.0,
+  "heading_weight": 10.0,
+  "speed_weight": 0.9,
+  "turn_weight": 0.055,
+  "cost_scale": 1.0,
+  "horizon": 20,
+  "batch_size": 1000,
+  "wheel_limit": null,
+  "timeout": 100.0
+}

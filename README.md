@@ -15,7 +15,7 @@
 
 ### 项目索引
 
-- [两轮差速车控制实验](projects/differential-drive-control-lab/README.md) · [English](projects/differential-drive-control-lab/README.en.md) · ROS 2 Jazzy / Gazebo Sim 8 · 轮速 PID、六种 Gazebo 跟踪入口与 MTTP 离线规划的参数对照。
+- [两轮差速车控制实验](projects/differential-drive-control-lab/README.md) · [English](projects/differential-drive-control-lab/README.en.md) · ROS 2 Jazzy / Gazebo Sim 8 · 轮速 PID、六种 Gazebo 跟踪入口与 MTTP 离线规划的参数对照。新增 [LQR](projects/differential-drive-control-lab/lqr.md) 与 [TVLQR](projects/differential-drive-control-lab/tvlqr.md) 权重实验，含 30 段 Gazebo 实录。
 
 ### 笔记索引
 
